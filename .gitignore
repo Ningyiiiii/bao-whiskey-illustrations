@@ -1,0 +1,23 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# WorkBuddy / Codex local state
+.workbuddy/
+.codex/
+
+# Generated output (keep examples, ignore per-article generations)
+assets/*-illustrations/
+output/
+tmp/
+
+# Logs
+*.log
